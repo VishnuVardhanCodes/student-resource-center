@@ -2,9 +2,9 @@
 
 A modern, responsive website designed to provide students with comprehensive academic resources, study tools, and educational materials. Built with HTML, CSS, and JavaScript for optimal performance and user experience.
 
-## 🌟 Features
+ 🌟 Features
 
-### Core Features
+ Core Features
 - **Responsive Design**: Fully responsive layout that works on all devices
 - **Modern UI/UX**: Clean, professional design with smooth animations
 - **Interactive Navigation**: Smooth scrolling and mobile-friendly navigation
@@ -12,7 +12,7 @@ A modern, responsive website designed to provide students with comprehensive aca
 - **Contact Form**: Functional contact form with validation
 - **SEO Optimized**: Meta tags and semantic HTML for better search visibility
 
-### Sections
+Sections
 1. **Hero Section**: Eye-catching introduction with call-to-action buttons
 2. **Features**: Highlighting key benefits and features
 3. **Resources**: Comprehensive collection of study materials and tools
@@ -20,7 +20,7 @@ A modern, responsive website designed to provide students with comprehensive aca
 5. **Contact**: Contact information and form
 6. **Footer**: Additional links and social media
 
-### Interactive Elements
+ Interactive Elements
 - Mobile-responsive hamburger menu
 - Resource filtering system
 - Form validation and submission
@@ -28,18 +28,18 @@ A modern, responsive website designed to provide students with comprehensive aca
 - Hover effects and animations
 - Loading states and notifications
 
-## 🚀 Getting Started
+ 🚀 Getting Started
 
-### Prerequisites
+ Prerequisites
 - A modern web browser (Chrome, Firefox, Safari, Edge)
 - No additional software required - runs entirely in the browser
 
-### Installation
+ Installation
 1. Download or clone the project files
 2. Open `index.html` in your web browser
 3. The website is ready to use!
 
-### File Structure
+ File Structure
 ```
 student-resource-hub/
 ├── index.html          # Main HTML file
@@ -48,42 +48,42 @@ student-resource-hub/
 └── README.md          # Project documentation
 ```
 
-## 🎨 Design Features
+ 🎨 Design Features
 
-### Color Scheme
+ Color Scheme
 - **Primary Blue**: #2563eb (Modern, trustworthy)
 - **Success Green**: #10b981 (Positive actions)
 - **Warning Orange**: #f59e0b (Attention-grabbing)
 - **Neutral Grays**: Various shades for text and backgrounds
 
-### Typography
+ Typography
 - **Font Family**: Inter (Google Fonts)
 - **Weights**: 300, 400, 500, 600, 700
 - **Responsive**: Scales appropriately on all devices
 
-### Animations
+ Animations
 - Smooth hover effects
 - Fade-in animations on scroll
 - Floating cards in hero section
 - Button click animations
 - Loading states
 
-## 📱 Responsive Design
+ 📱 Responsive Design
 
 The website is fully responsive and optimized for:
 - **Desktop**: 1200px+ (Full layout with side-by-side sections)
 - **Tablet**: 768px - 1199px (Adjusted grid layouts)
 - **Mobile**: < 768px (Single column, mobile menu)
 
-### Mobile Features
+ Mobile Features
 - Hamburger navigation menu
 - Touch-friendly buttons and interactions
 - Optimized typography and spacing
 - Simplified layouts for small screens
 
-## 🔧 Customization
+ 🔧 Customization
 
-### Adding New Resources
+ Adding New Resources
 To add new resources to the website:
 
 1. **Add HTML Structure**:
@@ -103,17 +103,17 @@ To add new resources to the website:
 <button class="filter-btn" data-filter="your-category">Category Name</button>
 ```
 
-### Styling Customization
+ Styling Customization
 - Modify colors in `styles.css` by changing CSS custom properties
 - Adjust animations by modifying keyframes
 - Update typography by changing font-family declarations
 
-### JavaScript Functionality
+ JavaScript Functionality
 - Add new interactive features in `script.js`
 - Extend form validation as needed
 - Implement additional filtering options
 
-## 🛠️ Browser Support
+ 🛠️ Browser Support
 
 - **Chrome**: 60+
 - **Firefox**: 55+
@@ -121,7 +121,7 @@ To add new resources to the website:
 - **Edge**: 79+
 - **Mobile Browsers**: iOS Safari, Chrome Mobile
 
-## 📈 Performance Features
+ 📈 Performance Features
 
 - **Optimized Images**: SVG icons and minimal image usage
 - **Efficient CSS**: Minimal redundancy and optimized selectors
@@ -129,7 +129,7 @@ To add new resources to the website:
 - **Lazy Loading**: Intersection Observer for animations
 - **Minimal JavaScript**: Lightweight, focused functionality
 
-## 🔒 Accessibility
+ 🔒 Accessibility
 
 - **Semantic HTML**: Proper heading hierarchy and landmarks
 - **Keyboard Navigation**: Full keyboard accessibility
@@ -137,14 +137,14 @@ To add new resources to the website:
 - **Screen Reader Support**: Proper ARIA labels and descriptions
 - **Color Contrast**: WCAG AA compliant color combinations
 
-## 📞 Contact & Support
+ 📞 Contact & Support
 
 For questions or support:
 - **Email**: info@studentresourcehub.com
 - **Phone**: +1 (555) 123-4567
 - **Address**: 123 Education Street, Learning City, LC 12345
 
-## 🤝 Contributing
+ 🤝 Contributing
 
 1. Fork the project
 2. Create a feature branch
@@ -152,11 +152,11 @@ For questions or support:
 4. Test thoroughly
 5. Submit a pull request
 
-## 📄 License
+ 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## 🎯 Future Enhancements
+ 🎯 Future Enhancements
 
 - **Search Functionality**: Add search capability for resources
 - **User Accounts**: Student registration and personalized dashboards
@@ -165,7 +165,7 @@ This project is open source and available under the [MIT License](LICENSE).
 - **Mobile App**: Native mobile application
 - **API Integration**: Connect with external educational APIs
 
-## 📊 Analytics & SEO
+ 📊 Analytics & SEO
 
 The website includes:
 - **Meta Tags**: Optimized for search engines
